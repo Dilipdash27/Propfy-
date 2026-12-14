@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "outDir": "/tmp/propai-dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": ["types/node-shim.d.ts", "src/lib/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules", "src/lib/db/supabase.ts"]
+}
