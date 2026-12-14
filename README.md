@@ -1,4 +1,4 @@
-# PropAI India — AI-Powered Real Estate Marketplace & Lead Generation Agent
+# Propfy One — AI-Powered Real Estate Marketplace & Lead Generation Agent
 
 An AI-first real estate marketplace built with **Next.js (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL + RLS + Private Storage), OpenAI, Razorpay, WhatsApp Business Cloud API, and AI Voice Calling**.
 
